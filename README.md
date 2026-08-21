@@ -4,7 +4,7 @@
 
 ## Stats
 
-- **Total assets**: 4057
+- **Total assets**: 4389
 - **License**: CC0-1.0 (all Kenney assets are public domain)
 - **Source**: [kenney.nl](https://kenney.nl)
 
@@ -12,8 +12,11 @@
 
 | Pack | Assets | License | Link |
 |------|--------|---------|------|
+| Kenney Mini Forest | 115 | CC0-1.0 | [Link](https://kenney.nl/assets/mini-forest) |
+| Kenney Modular Cave Kit | 209 | CC0-1.0 | [Link](https://kenney.nl/assets/modular-cave-kit) |
 | Kenney Nature Kit | 3285 | CC0-1.0 | [Link](https://kenney.nl/assets/nature-kit) |
 | Kenney Platformer Kit | 772 | CC0-1.0 | [Link](https://kenney.nl/assets/platformer-kit) |
+| Kenney Skyboxes | 8 | CC0-1.0 | [Link](https://kenney.nl/assets/skyboxes) |
 
 ## Structure
 
@@ -22,7 +25,7 @@ assets-3d-nature/
 ├── assets/kenney/    # Organized by source pack
 ├── previews/         # Pack preview images
 ├── LICENSES/         # License files per pack
-├── manifest.json     # Machine-readable asset index (4057 entries)
+├── manifest.json     # Machine-readable asset index (4389 entries)
 ├── tags.json         # Genre, theme, style tags
 └── README.md
 ```
